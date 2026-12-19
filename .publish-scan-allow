@@ -1,0 +1,3 @@
+# Reviewed false positives for the pre-publish scan (one regular expression per line).
+# A made-up secret that the audit chain test sets and restores; it keys nothing outside the test.
+^secret\s+(commit \w+ \(added lines\)|src/lib/audit/chain\.test\.ts):\d+\s+const SECRET\s=\s"test-session-secret-test-session-secret";$
